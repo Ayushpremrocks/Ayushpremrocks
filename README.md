@@ -85,43 +85,23 @@ const ayush = {
 
 ---
 
-## 🏆 Competitive Programming Profiles
+<h2 align="center">🏆 Competitive Programming</h2>
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://leetcode.com/u/ayushpremrocks">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-</a>
-<br><br>
-<a href="https://leetcode.com/u/ayushpremrocks">
-<img src="https://leetcard.jacoblin.cool/ayushpremrocks?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" width="100%"/>
-</a>
-</td>
-<td align="center" width="33%">
-<a href="https://codeforces.com/profile/ayushpremrocks">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-</a>
-<br><br>
-<a href="https://codeforces.com/profile/ayushpremrocks">
-<img src="https://codeforces-readme-stats.vercel.app/api/card?username=ayushpremrocks&theme=github_dark" alt="Codeforces Stats" width="100%"/>
-</a>
-</td>
-<td align="center" width="33%">
-<a href="https://www.codechef.com/users/ayushpremrocks">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef"/>
-</a>
-<br><br>
-<a href="https://www.codechef.com/users/ayushpremrocks">
-<img src="https://img.shields.io/badge/Rating-1600%20%7C%203★-5B4638?style=flat-square&logo=codechef&logoColor=white" width="100%" height="30px" alt="CodeChef Rating"/>
-<br>
-<img src="https://img.shields.io/badge/Division-Div%202-blue?style=flat-square" width="100%" alt="CodeChef Div"/>
-</a>
-</td>
-</tr>
-</table>
-</div>
+<p align="center"><i>Live ratings, refreshed daily. Click a card to open the profile.</i></p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/ayushpremrocks"><img src="cards/leetcode.svg" width="32%" alt="LeetCode stats"/></a>
+  <a href="https://codeforces.com/profile/ayushpremrocks"><img src="cards/codeforces.svg" width="32%" alt="Codeforces stats"/></a>
+  <a href="https://www.codechef.com/users/ayushpremrocks"><img src="cards/codechef.svg" width="32%" alt="CodeChef stats"/></a>
+</p>
+
+<h3 align="center">🔥 LeetCode Activity</h3>
+
+<p align="center">
+  <a href="https://leetcode.com/u/ayushpremrocks">
+    <img src="https://leetcard.jacoblin.cool/ayushpremrocks?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="60%" alt="LeetCode activity heatmap"/>
+  </a>
+</p>
 
 ---
 
